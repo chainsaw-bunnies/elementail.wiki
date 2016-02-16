@@ -1,6 +1,6 @@
 Here's where we'll all work on the story
 
-There's a curse on Hatspace, the pocket dimension where Bunnies wait until their magician pulls them out of a hat.
+The Great and Powerful Montague has cursed Hatspace, the pocket dimension where Bunnies wait until their magician pulls them out of a hat.
 It's up to Hopmella to rescue her friends and save the realm!
 
 Things to think about:
