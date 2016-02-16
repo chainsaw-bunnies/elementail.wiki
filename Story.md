@@ -31,3 +31,5 @@ Why did Montague curse Hatspace?
 It was something to do with Hopmella, I'm guessing. Maybe she spends too much time there, and doesn't appear out of the hat when she's supposed to, and it ruins his act? I mean, how bad would that be, you pull the rabbit out of a hat, but nothing comes. Terrible act.  
 There's also the thing about the bondmate.  
 Maybe Hopmella's bondmate is in Hatspace?  
+
+What if every fifth level, or once the player somehow earns the next cutscene, there's a dummy level where all you have to do is move Hopmella to an object that leads to the cutscene. Like, for example, in the preceding levels Hopmella's collecting spell fragments, and then on the cutscene level, she assembles the spell, and hops over a Magician's Hat, which teleports to the cutscene or something.  
