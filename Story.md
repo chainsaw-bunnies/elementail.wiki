@@ -28,6 +28,6 @@ Maybe Montague has a bad temper, and so he cursed Hatspace. But Hopmella is part
 Do you really want someone *besides* Montague to be the one who placed the curse? I mean, we've already made a wonderful antagonist, no need to make a different one.  
 So Montague placed the curse on Hatspace.  
 Why did Montague curse Hatspace?  
-It was something to do with Hopmella, I'm guessing. Maybe she spends too much time there, and doesn't appear out of the hat when she's supposed to, and it ruins his act? I mean, how bad would that be, you pull the rabbit out of a hat, but nothing comes. Terrible act. 
+It was something to do with Hopmella, I'm guessing. Maybe she spends too much time there, and doesn't appear out of the hat when she's supposed to, and it ruins his act? I mean, how bad would that be, you pull the rabbit out of a hat, but nothing comes. Terrible act.  
 There's also the thing about the bondmate.  
 Maybe Hopmella's bondmate is in Hatspace?  
